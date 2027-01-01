@@ -180,14 +180,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="188.0589822649964" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="188.0589822649964" y="0" width="92.12292911342209" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="280.1819113784185" y="0" width="84.02802016339882" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="364.2099315418173" y="0" width="59.03477708797123" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="423.24470862978853" y="0" width="15.299513225467281" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="438.54422185525584" y="0" width="8.569464989555618" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="447.1136868448114" y="0" width="6.482787863593414" height="8" fill="#F05138"/>
-                    <rect mask="url(#languages-bar)" x="453.59647470840486" y="0" width="6.403525291595163" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="188.04565107854467" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="188.04565107854467" y="0" width="92.14900730316997" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="280.1946583817146" y="0" width="84.02206355770801" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="364.2167219394226" y="0" width="59.030592211444635" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="423.2473141508672" y="0" width="15.298428668585327" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="438.5457428194526" y="0" width="8.56885751452735" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="447.1146003339799" y="0" width="6.482328309613617" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="453.59692864359357" y="0" width="6.4030713564064135" height="8" fill="#00ADD8"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -1354,7 +1354,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 1 Jan 2027, 13:04:03 (timezone America/Los_Angeles) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 1 Jan 2027, 14:04:18 (timezone America/Los_Angeles) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
